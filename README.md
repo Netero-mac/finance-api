@@ -6,11 +6,7 @@ API REST de controle financeiro pessoal feita com **Laravel**, com uma interface
 
 ## Demonstração
 
-**https://finance-api-o6mw.onrender.com**
-
-Usuário de teste: `demo@finance.test` · senha: `demo12345`
-
-A demonstração roda no plano gratuito da Render: se ficar um tempo sem acessos, o primeiro carregamento pode levar cerca de 1 minuto. Os dados de exemplo (de janeiro até o mês atual) são recriados a cada reinício do servidor.
+> **Atenção:** a API não está mais hospedada online. Para usar, é preciso instalar e rodar na sua máquina, seguindo os passos de [Como rodar](#como-rodar). O seed cria o usuário de exemplo `demo@finance.test` / `demo12345`.
 
 ![Painel do Finance](docs/painel.png)
 
@@ -145,7 +141,7 @@ Accept: application/json
 **Login**
 
 ```bash
-curl -X POST https://finance-api-o6mw.onrender.com/api/login \
+curl -X POST http://127.0.0.1:8000/api/login \
   -H "Accept: application/json" -H "Content-Type: application/json" \
   -d '{"email":"demo@finance.test","password":"demo12345"}'
 ```
